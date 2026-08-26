@@ -1,0 +1,9 @@
+{
+  "api_version": "v2",
+  "credentials_embedded": false,
+  "openapi_sha256": "228f3cf999f801d03634f0dad1fc6d296671bc13a8cf0d80994b00a57b62f910",
+  "operation_count": 349,
+  "production_authority_created": false,
+  "schema": "financegpt.ecosystem-contract-pin.v1",
+  "scope_count": 66
+}
